@@ -1,0 +1,14 @@
+[render]
+internal_resolution = "2560x1440"
+output_resolution = "3840x2160"
+ray_tracing = true
+frame_cap = 30
+
+[memory]
+expected_vram_gb = 16
+expected_ram_gb = 48
+shader_cache_prewarm = true
+
+[vendor_paths]
+nvidia = "streamline_dlss"
+amd = "rdna_fsr3"

@@ -1,0 +1,9 @@
+[package]
+name = "project-whiplash"
+version = "0.2.0"
+edition = "2021"
+description = "Unified-memory headroom checker and GPU profile validator for Whiplash VIctory builds"
+
+[[bin]]
+name = "whiplash-guard"
+path = "src/main.rs"
